@@ -1,3 +1,5 @@
+**Read online:** [adam-bouafia.github.io/Smart-Fan-Project](https://adam-bouafia.github.io/Smart-Fan-Project/)
+
 Smart Fan Project - SE4IOT
 
 Introduction :
